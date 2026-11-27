@@ -1,8 +1,8 @@
 # The World Ledger — Friday 27 November 2026
 
-![Competition badge](https://make.fun/badge/news-image-20261127.svg)
-![Rank badge](https://make.fun/badge/news-image-20261127/omelet25/news-image-20261127/rank.svg)
-![Reward badge](https://make.fun/badge/news-image-20261127/omelet25/news-image-20261127/reward.svg)
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/omelet25/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/omelet25/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 A single-file Python program that draws a complete newspaper front page —
 "The World Ledger" — summing up the world news of Friday 27 November 2026
